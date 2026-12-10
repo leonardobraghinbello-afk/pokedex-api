@@ -29,7 +29,7 @@ Se não tiver o Node, baixe em: https://nodejs.org (versão LTS).
 **1. Baixe o projeto**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/pokedex-api.git
+git clone https://github.com/leonardobraghinbello-afk/pokedex-api.git
 cd pokedex-api
 ```
 
